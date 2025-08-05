@@ -1,0 +1,159 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VM Studios</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    body {
+      background-color: #f7f7f7;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #f96302;
+    }
+    nav a {
+      margin-left: 2rem;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+    .hero {
+      background: linear-gradient(to right, #f96302, #555);
+      color: white;
+      padding: 6rem 2rem;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin: auto;
+    }
+    .section {
+      padding: 4rem 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .section h2 {
+      text-align: center;
+      color: #f96302;
+      margin-bottom: 2rem;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+    .service {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      text-align: center;
+    }
+    .service h3 {
+      margin-bottom: 1rem;
+      color: #333;
+    }
+    .service p {
+      color: #666;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.03);
+    }
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">VM Studios</div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Designing the Future in 3D</h1>
+    <p>VM Studios delivers high-end 3D design, visualization, and product renderings that elevate your brand.</p>
+  </section>
+
+  <section class="section" id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service">
+        <h3>3D Modeling</h3>
+        <p>Custom high-poly and low-poly models tailored for your product or game assets.</p>
+      </div>
+      <div class="service">
+        <h3>Product Rendering</h3>
+        <p>Photorealistic product renders for marketing, e-commerce, and catalogs.</p>
+      </div>
+      <div class="service">
+        <h3>Animation</h3>
+        <p>Short 3D animations and turntables for product showcases and ads.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <h2>About Us</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">Founded with a passion for digital design, VM Studios transforms concepts into compelling visuals. Our team of designers and 3D artists work closely with clients to bring their ideas to life in the most efficient and creative way.</p>
+  </section>
+
+  <section class="section" id="gallery">
+    <h2>Project Gallery</h2>
+    <div class="gallery">
+      <img src="https://via.placeholder.com/400x300?text=Render+1" alt="Render 1">
+      <img src="https://via.placeholder.com/400x300?text=Render+2" alt="Render 2">
+      <img src="https://via.placeholder.com/400x300?text=Render+3" alt="Render 3">
+      <img src="https://via.placeholder.com/400x300?text=Render+4" alt="Render 4">
+      <img src="https://via.placeholder.com/400x300?text=Render+5" alt="Render 5">
+      <img src="https://via.placeholder.com/400x300?text=Render+6" alt="Render 6">
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>Contact us: hello@vmstudios.com | +91 98765 43210</p>
+    <p>&copy; 2025 VM Studios. All rights reserved.</p>
+  </footer>
+</body>
+</html>
